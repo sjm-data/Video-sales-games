@@ -59,7 +59,7 @@ This project processes raw video game sales data to filter modern market trends 
    ```
 3. Install the required libraries:
    ```bash
-   pip install pandas matplotlib
+   pip install pandas matplotlib numpy openpyxl python-dateutil pytz pillow
    ```
 4. Run the analysis script:
    ```bash
