@@ -51,7 +51,7 @@ This project processes raw video game sales data to filter modern market trends 
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/sjm-data/Video-sales-games
    ```
 2. Navigate to the project directory:
    ```bash
